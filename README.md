@@ -53,9 +53,6 @@ flowchart TD
 ```
 ai-model-testing-framework/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/
 │   ├── models/
 │   │   └── model_interface.py   # Protocol + PerfectModel, NoisyModel, SlowModel mocks
@@ -156,12 +153,3 @@ Python 3.11 · pytest · dataclasses · statistics · math · GitHub Actions CI
 No ML framework required for the framework itself — works with any callable model.
 sklearn is an optional dev dependency for integration examples.
 
----
-
-## Resume Bullets
-
-See [`docs/resume-bullets.md`](docs/resume-bullets.md)
-
-## Interview Notes
-
-See [`docs/interview-notes.md`](docs/interview-notes.md)
